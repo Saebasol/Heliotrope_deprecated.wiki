@@ -6,18 +6,18 @@
 
 ### Proxy
 
-[Image proxy](https://github.com/Saebasol/Heliotrope/wiki/Proxy): ``GET /proxy/<shuffled_image_url:str>``
+[Image proxy](https://github.com/Saebasol/Heliotrope/wiki/API#proxy-1): ``GET /proxy/<shuffled_image_url:str>``
 
 ### Hitomi
 
-``GET /hitomi/galleryinfo/<index:int>``
+[Get Galleyinfo](https://github.com/Saebasol/Heliotrope/wiki/API#galleryinfo): ``GET /hitomi/galleryinfo/<index:int>``
 
-``GET /hitomi/images/<index:int>``
+[Get Image info](https://github.com/Saebasol/Heliotrope/wiki/API#images): ``GET /hitomi/images/<index:int>``
 
-``GET /hitomi/index``
+[Get latest index list of Korean](https://github.com/Saebasol/Heliotrope/wiki/API#index): ``GET /hitomi/index``
 
-``GET /hitomi/info/<index:int>``
+[Get info](https://github.com/Saebasol/Heliotrope/wiki/API#info): ``GET /hitomi/info/<index:int>``
 
-``GET /hitomi/integrated/<index:int>``
+[Get Integrated info](https://github.com/Saebasol/Heliotrope/wiki/API#integrated): ``GET /hitomi/integrated/<index:int>``
 
-``GET /hitomi/list/<num:int>``
+[Get list](https://github.com/Saebasol/Heliotrope/wiki/API#list): ``GET /hitomi/list/<num:int>``
