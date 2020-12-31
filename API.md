@@ -76,3 +76,53 @@ URL: ``https://doujinshiman.ga/v3/api/hitomi/galleryinfo/<index:int>``
 ```json
 {"status": 404, "message": "not_found"}
 ```
+
+### Images
+
+Get Hitomi image info
+
+Method: ``GET``
+
+URL: ``https://doujinshiman.ga/v3/api/hitomi/images/<index:int>``
+
+#### Response
+
+##### 200 OK
+
+```json5
+{
+    "status": 200,
+    "images": [
+        {
+            "url": str // shuffled_image_url
+        },
+        ...
+    ]
+}
+```
+
+##### 404 Not Found
+
+```json
+{"status": 404, "message": "not_found"}
+```
+
+### Index
+
+Get latest Hitomi index list of Korean
+
+Method: ``GET``
+
+URL: ``https://doujinshiman.ga/v3/api/hitomi/index``
+
+#### Response
+
+##### 200 OK
+
+```json5
+[
+    int,
+    ...
+]
+```
+
