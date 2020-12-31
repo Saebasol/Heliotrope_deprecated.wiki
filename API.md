@@ -2,6 +2,8 @@
 
 ## Proxy
 
+***
+
 ### Proxy
 
 Hitomi and pixiv image proxying
@@ -24,7 +26,11 @@ image_bytes
 {"statua": 400, "message": "bad_request"}
 ```
 
+***
+
 ## Hitomi
+
+***
 
 ### Galleryinfo
 
@@ -77,6 +83,8 @@ URL: ``https://doujinshiman.ga/v3/api/hitomi/galleryinfo/<index:int>``
 {"status": 404, "message": "not_found"}
 ```
 
+***
+
 ### Images
 
 Get Hitomi image info
@@ -106,11 +114,7 @@ URL: ``https://doujinshiman.ga/v3/api/hitomi/images/<index:int>``
 {"status": 404, "message": "not_found"}
 ```
 
-##### 404 Not Found
-
-```json
-{"status": 404, "message": "not_found"}
-```
+***
 
 ### Index
 
@@ -130,6 +134,8 @@ URL: ``https://doujinshiman.ga/v3/api/hitomi/index``
     ...
 ]
 ```
+
+***
 
 ### Info
 
@@ -198,6 +204,8 @@ URL: ``https://doujinshiman.ga/v3/api/hitomi/info/<index:int>``
 }
 
 ```
+
+***
 
 ### Integrated
 
@@ -294,6 +302,8 @@ URL: ``https://doujinshiman.ga/v3/api/hitomi/integrated/<index:int>``
     ]
 }
 ```
+
+***
 
 ### List
 
