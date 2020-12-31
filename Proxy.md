@@ -6,7 +6,7 @@ Method: ``GET``
 
 URL: ``https://doujinshiman.ga/v3/api/proxy/<shuffled_image_url:str>``
 
-## Responses
+## Response
 
 ### 200 OK
 
