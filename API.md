@@ -100,6 +100,11 @@ URL: ``https://doujinshiman.ga/v3/api/hitomi/images/<index:int>``
     ]
 }
 ```
+##### 404 Not Found
+
+```json
+{"status": 404, "message": "not_found"}
+```
 
 ##### 404 Not Found
 
