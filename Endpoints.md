@@ -2,11 +2,11 @@
 
 ## BaseURL
 
-``https://doujinshiman.ga/v3/api``# 
+``https://doujinshiman.ga/v3/api``
 
 ### Proxy
 
-``GET /proxy/<shuffled_image_url:str>``
+[Image proxy](https://github.com/Saebasol/Heliotrope/wiki/Proxy): ``GET /proxy/<shuffled_image_url:str>``
 
 ### Hitomi
 
