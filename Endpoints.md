@@ -8,7 +8,9 @@
 
 You can get approval for use through [Hiyobot](https://github.com/Saebasol/Hiyobot)
 
-After entering the ``&api`` command, wait for the administrator's approval. That's it!
+After entering the ``&api (purpose)`` command (You should simply write the purpose of using the API)  
+Then wait for the administrator's approval.   
+That's it!
 
 If approved, add the following to the header. ``{"Authorization": "your_token"}``
 
