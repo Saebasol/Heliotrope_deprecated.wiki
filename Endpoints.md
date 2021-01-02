@@ -4,6 +4,14 @@
 
 ``https://doujinshiman.ga/v3/api``
 
+### Authorization
+
+You can get approval for use through [Hiyobot](https://github.com/Saebasol/Hiyobot)
+
+After entering the ``&api`` command, wait for the administrator's approval. That's it!
+
+If approved, add the following to the header. ``{"Authorization": "your_token"}``
+
 ### Proxy
 
 [Image proxy](https://github.com/Saebasol/Heliotrope/wiki/API#proxy-1): ``GET /proxy/<shuffled_image_url:str>``
