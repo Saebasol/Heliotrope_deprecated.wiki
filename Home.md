@@ -2,7 +2,7 @@
 
 ## BaseURL
 
-``https://doujinshiman.ga/v4/api``
+``https://beta.doujinshiman.ga/v4/api``
 
 ### Proxy
 
@@ -13,8 +13,6 @@
 [Get Galleyinfo](https://github.com/Saebasol/Heliotrope/wiki/API#galleryinfo): ``GET /hitomi/galleryinfo/<index:int>``
 
 [Get Image info](https://github.com/Saebasol/Heliotrope/wiki/API#images): ``GET /hitomi/images/<index:int>``
-
-[Get latest index list of Korean](https://github.com/Saebasol/Heliotrope/wiki/API#index): ``GET /hitomi/index``
 
 [Get info](https://github.com/Saebasol/Heliotrope/wiki/API#info): ``GET /hitomi/info/<index:int>``
 
