@@ -3,17 +3,3 @@
 ## BaseURL
 
 ``https://beta.doujinshiman.ga/v4/api``
-
-### Proxy
-
-[Image proxy](https://github.com/Saebasol/Heliotrope/wiki/API#proxy-1): ``GET /proxy/<shuffled_image_url:str>``
-
-### Hitomi
-
-[Get Galleyinfo](https://github.com/Saebasol/Heliotrope/wiki/API#galleryinfo): ``GET /hitomi/galleryinfo/<index:int>``
-
-[Get Image info](https://github.com/Saebasol/Heliotrope/wiki/API#images): ``GET /hitomi/images/<index:int>``
-
-[Get info](https://github.com/Saebasol/Heliotrope/wiki/API#info): ``GET /hitomi/info/<index:int>``
-
-[Get list](https://github.com/Saebasol/Heliotrope/wiki/API#list): ``GET /hitomi/list/<num:int>``
